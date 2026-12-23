@@ -90,23 +90,24 @@ body {
 }
 
 .topbar-inner {
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
   align-items: center;
-  justify-content: space-between;
   height: 64px;
   gap: 16px;
 }
 
-.brand {
-  text-decoration: none;
-  color: var(--text);
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 1.05rem;
-  letter-spacing: -0.02em;
+.nav-links {
+  grid-column: 2;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
 }
 
-.nav-links { display: flex; gap: 24px; }
+.topbar-inner .icon-btn {
+  grid-column: 3;
+  justify-self: end;
+}
 .nav-links a {
   color: var(--text-muted);
   text-decoration: none;
